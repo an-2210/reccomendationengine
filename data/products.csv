@@ -1,0 +1,65 @@
+ProductID,ProductName,Category,Price
+1,Bread,Bakery,557
+2,Brown Bread,Bakery,219
+3,Burger Bun,Bakery,90
+4,Croissant,Bakery,478
+5,Cake,Bakery,178
+6,Muffin,Bakery,291
+7,Bagel,Bakery,205
+8,Donut,Bakery,252
+9,Milk,Dairy,471
+10,Butter,Dairy,448
+11,Cheese,Dairy,74
+12,Yogurt,Dairy,365
+13,Eggs,Dairy,234
+14,Cream,Dairy,414
+15,Paneer,Dairy,61
+16,Curd,Dairy,553
+17,Coffee,Beverages,58
+18,Tea,Beverages,289
+19,Green Tea,Beverages,413
+20,Soft Drink,Beverages,315
+21,Energy Drink,Beverages,204
+22,Juice,Beverages,494
+23,Mineral Water,Beverages,132
+24,Soda,Beverages,404
+25,Chips,Snacks,183
+26,Cookies,Snacks,174
+27,Chocolate,Snacks,177
+28,Popcorn,Snacks,511
+29,Nuts,Snacks,406
+30,Crackers,Snacks,337
+31,Nachos,Snacks,518
+32,Granola Bar,Snacks,354
+33,Rice,Grocery,416
+34,Wheat Flour,Grocery,512
+35,Sugar,Grocery,555
+36,Salt,Grocery,263
+37,Cooking Oil,Grocery,164
+38,Pasta,Grocery,335
+39,Noodles,Grocery,555
+40,Lentils,Grocery,261
+41,Soap,Personal Care,151
+42,Shampoo,Personal Care,533
+43,Conditioner,Personal Care,93
+44,Toothpaste,Personal Care,531
+45,Toothbrush,Personal Care,90
+46,Face Wash,Personal Care,531
+47,Lotion,Personal Care,595
+48,Deodorant,Personal Care,230
+49,Detergent,Household,184
+50,Dishwash Liquid,Household,48
+51,Floor Cleaner,Household,59
+52,Glass Cleaner,Household,592
+53,Bleach,Household,554
+54,Trash Bags,Household,344
+55,Paper Towels,Household,244
+56,Tissues,Household,104
+57,Frozen Pizza,Frozen Foods,373
+58,Ice Cream,Frozen Foods,513
+59,Frozen Fries,Frozen Foods,302
+60,Frozen Peas,Frozen Foods,357
+61,Frozen Nuggets,Frozen Foods,211
+62,Frozen Corn,Frozen Foods,64
+63,Frozen Fish,Frozen Foods,442
+64,Frozen Vegetables,Frozen Foods,524
